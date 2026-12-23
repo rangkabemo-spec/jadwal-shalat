@@ -125,7 +125,7 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
 
     # Ambil tanggal Hijriah untuk ESOK HARI (adj=0 karena default API menghitung dari hari ini)
     try:
-        res_hijri = fetch_json("https://api.myquran.com/v2/cal/hijr/?adj=0")
+        res_hijri = fetch_json("https://api.myquran.com/v2/cal/hijr/?adj=1")
         if res_hijri.get("status") and "data" in res_hijri:
             date_list = res_hijri["data"].get("date", [])
             if len(date_list) >= 2:
