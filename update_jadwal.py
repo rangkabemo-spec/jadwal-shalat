@@ -4,9 +4,10 @@ import html
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
-# 1. Konfigurasi Zona Waktu WIB (UTC+7)
+# 1. Konfigurasi Zona Waktu WIB (UTC+7) & Target Tanggal ESOK HARI
 WIB = timezone(timedelta(hours=7))
 now = datetime.now(WIB)
+target = now + timedelta(days=1)
 
 # Daftar nama hari & bulan dalam Bahasa Indonesia
 HARI = {
@@ -18,7 +19,7 @@ BULAN = {
     7: "Juli", 8: "Agustus", 9: "September", 10: "Oktober", 11: "November", 12: "Desember"
 }
 
-tanggal_masehi = f"{HARI[now.strftime('%A')]}, {now.day} {BULAN[now.month]} {now.year}"
+tanggal_masehi = f"{HARI[target.strftime('%A')]}, {target.day} {BULAN[target.month]} {target.year}"
 
 # 2. ID Kota dari API publik (referensi Kemenag via MyQuran API v2)
 KOTA_MAP = {
@@ -93,7 +94,6 @@ def ambil_hadits_dari_web(url_hadits):
             break
 
     if arab_index != -1:
-        # Ambil baris judul/kategori tepat sebelum teks Arab (jika bukan tanggal/header navigasi)
         if arab_index > 0:
             prev_line = lines[arab_index - 1]
             if (
@@ -103,13 +103,11 @@ def ambil_hadits_dari_web(url_hadits):
             ):
                 hasil["judul"] = prev_line
 
-        # Cari terjemahan Bahasa Indonesia setelah teks Arab
         for next_line in lines[arab_index + 1 : arab_index + 8]:
             if len(next_line) > 30 and not re.search(r"[\u0600-\u06FF]{5,}", next_line):
                 hasil["terjemahan"] = next_line
                 break
 
-    # Cari keterangan perawi (mendukung 'HR Tirmidzi 2442' maupun 'HR. Muslim')
     for line in lines:
         m_hr = re.search(r"\b(HR\.?\s+[A-Za-z0-9][A-Za-z0-9\s\-]*)", line)
         if m_hr:
@@ -122,12 +120,12 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
     with open(json_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    # Update tanggal Masehi
+    # Update tanggal Masehi untuk ESOK HARI
     data["poster_config"]["tanggal_masehi"] = tanggal_masehi
 
-    # Ambil tanggal Hijriah hari ini (jika tersedia dari API MyQuran)
+    # Ambil tanggal Hijriah untuk ESOK HARI (adj=0 karena default API menghitung dari hari ini)
     try:
-        res_hijri = fetch_json("https://api.myquran.com/v2/cal/hijr/?adj=-1")
+        res_hijri = fetch_json("https://api.myquran.com/v2/cal/hijr/?adj=0")
         if res_hijri.get("status") and "data" in res_hijri:
             date_list = res_hijri["data"].get("date", [])
             if len(date_list) >= 2:
@@ -135,14 +133,14 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
     except Exception as e:
         print(f"Menggunakan tanggal_hijriah yang ada di JSON (gagal fetch API Hijriah): {e}")
 
-    # Terapkan logika catatan_khusus berdasarkan tanggal Hijriah (13, 14, 15)
+    # Terapkan logika catatan_khusus berdasarkan tanggal Hijriah esok hari (13, 14, 15)
     tanggal_hijriah = data["poster_config"].get("tanggal_hijriah", "")
     data["poster_config"]["catatan_khusus"] = cek_catatan_khusus(tanggal_hijriah)
 
-    # Ambil jadwal shalat per wilayah
+    # Ambil jadwal shalat per wilayah untuk ESOK HARI
     hasil_wilayah = {}
     for key, kota_id in KOTA_MAP.items():
-        url = f"https://api.myquran.com/v2/sholat/jadwal/{kota_id}/{now.year}/{now.month:02d}/{now.day:02d}"
+        url = f"https://api.myquran.com/v2/sholat/jadwal/{kota_id}/{target.year}/{target.month:02d}/{target.day:02d}"
         try:
             res = fetch_json(url)
             jadwal = res["data"]["jadwal"]
@@ -194,7 +192,7 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"Berhasil memperbarui {json_path} untuk {tanggal_masehi} ({tanggal_hijriah})")
+    print(f"Berhasil memperbarui {json_path} untuk ESOK HARI: {tanggal_masehi} ({tanggal_hijriah})")
     print(f"Hadits: {data['hadits_harian']['sumber_hadits']} | Judul: {data['hadits_harian']['judul']}")
     print(f"Catatan khusus: '{data['poster_config']['catatan_khusus']}'")
 
