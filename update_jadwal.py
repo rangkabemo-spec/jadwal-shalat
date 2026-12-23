@@ -53,6 +53,7 @@ def cek_catatan_khusus(tanggal_hijriah_str):
 def ambil_hadits_dari_web(url_hadits):
     """
     Mengambil hadits harian dari https://hadits.in/harian (HTML) atau endpoint JSON.
+    Mendukung format perawi dengan atau tanpa titik (misal: 'HR Tirmidzi 2442' atau 'HR. Muslim').
     """
     raw = fetch_text(url_hadits)
     # 1. Coba parsing sebagai JSON terlebih dahulu
@@ -61,6 +62,8 @@ def ambil_hadits_dari_web(url_hadits):
         if "data" in res_json and isinstance(res_json["data"], dict):
             h = res_json["data"]
             return {
+                "judul": h.get("judul", ""),
+                "pengantar": h.get("pengantar", ""),
                 "teks_arab": h.get("arab", ""),
                 "terjemahan": h.get("id", ""),
                 "sumber_hadits": h.get("sumber", "")
@@ -68,27 +71,47 @@ def ambil_hadits_dari_web(url_hadits):
     except json.JSONDecodeError:
         pass
 
-    # 2. Jika respons berupa halaman web HTML (seperti https://hadits.in/harian)
-    #    Bersihkan script/style dan ekstrak teks Arab & terjemahan secara umum
+    # 2. Parsing HTML (seperti https://hadits.in/harian)
     clean_html = re.sub(r"<(script|style).*?>.*?</\1>", " ", raw, flags=re.DOTALL | re.IGNORECASE)
     text_only = html.unescape(re.sub(r"<[^>]+>", "\n", clean_html))
     lines = [line.strip() for line in text_only.splitlines() if line.strip()]
 
-    hasil = {}
-    # Cari baris yang mengandung karakter Arab (rentang Unicode Arab)
+    hasil = {
+        "judul": "",
+        "pengantar": "",
+        "teks_arab": "",
+        "terjemahan": "",
+        "sumber_hadits": ""
+    }
+
+    # Cari baris teks Arab
+    arab_index = -1
     for i, line in enumerate(lines):
         if re.search(r"[\u0600-\u06FF]{10,}", line):
             hasil["teks_arab"] = line
-            # Biasanya terjemahan Bahasa Indonesia muncul di beberapa baris setelah teks Arab
-            for next_line in lines[i+1:i+6]:
-                if len(next_line) > 30 and not re.search(r"[\u0600-\u06FF]{5,}", next_line):
-                    hasil["terjemahan"] = next_line
-                    break
+            arab_index = i
             break
 
-    # Cari keterangan perawi (contoh: HR. Muslim, HR. Bukhari, dsb.)
+    if arab_index != -1:
+        # Ambil baris judul/kategori tepat sebelum teks Arab (jika bukan tanggal/header navigasi)
+        if arab_index > 0:
+            prev_line = lines[arab_index - 1]
+            if (
+                len(prev_line) > 5
+                and "Hadits Hari Ini" not in prev_line
+                and not re.search(r"\d{4}", prev_line)
+            ):
+                hasil["judul"] = prev_line
+
+        # Cari terjemahan Bahasa Indonesia setelah teks Arab
+        for next_line in lines[arab_index + 1 : arab_index + 8]:
+            if len(next_line) > 30 and not re.search(r"[\u0600-\u06FF]{5,}", next_line):
+                hasil["terjemahan"] = next_line
+                break
+
+    # Cari keterangan perawi (mendukung 'HR Tirmidzi 2442' maupun 'HR. Muslim')
     for line in lines:
-        m_hr = re.search(r"(HR\.\s*[A-Za-z0-9\s\-,]+)", line)
+        m_hr = re.search(r"\b(HR\.?\s+[A-Za-z0-9][A-Za-z0-9\s\-]*)", line)
         if m_hr:
             hasil["sumber_hadits"] = m_hr.group(1).strip()
             break
@@ -106,7 +129,6 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
     try:
         res_hijri = fetch_json("https://api.myquran.com/v2/cal/hijr/?adj=-1")
         if res_hijri.get("status") and "data" in res_hijri:
-            # Format API biasanya berupa list date: ['Rabu', '14 Rajab 1448 H', '23-12-2026']
             date_list = res_hijri["data"].get("date", [])
             if len(date_list) >= 2:
                 data["poster_config"]["tanggal_hijriah"] = date_list[1]
@@ -129,7 +151,6 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
             print(f"Gagal mengambil jadwal untuk {key}: {e}")
             return
 
-    # Mapping nama waktu di JSON ke key respons API
     mapping_waktu = [
         ("Imsak", "imsak"),
         ("Shubuh", "subuh"),
@@ -158,12 +179,15 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
     if url_hadits:
         try:
             h = ambil_hadits_dari_web(url_hadits)
-            if h.get("teks_arab"):
-                data["hadits_harian"]["teks_arab"] = h["teks_arab"]
-            if h.get("terjemahan"):
-                data["hadits_harian"]["terjemahan"] = h["terjemahan"]
-            if h.get("sumber_hadits"):
-                data["hadits_harian"]["sumber_hadits"] = h["sumber_hadits"]
+            if h.get("teks_arab") or h.get("terjemahan"):
+                data["hadits_harian"]["judul"] = h.get("judul", "")
+                data["hadits_harian"]["pengantar"] = h.get("pengantar", "")
+                if h.get("teks_arab"):
+                    data["hadits_harian"]["teks_arab"] = h["teks_arab"]
+                if h.get("terjemahan"):
+                    data["hadits_harian"]["terjemahan"] = h["terjemahan"]
+                if h.get("sumber_hadits"):
+                    data["hadits_harian"]["sumber_hadits"] = h["sumber_hadits"]
         except Exception as e:
             print(f"Melewati pembaruan hadits otomatis: {e}")
 
@@ -171,6 +195,7 @@ def update_jadwal_dan_json(json_path="jadwal_shalat_dan_hadits.json"):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
     print(f"Berhasil memperbarui {json_path} untuk {tanggal_masehi} ({tanggal_hijriah})")
+    print(f"Hadits: {data['hadits_harian']['sumber_hadits']} | Judul: {data['hadits_harian']['judul']}")
     print(f"Catatan khusus: '{data['poster_config']['catatan_khusus']}'")
 
 if __name__ == "__main__":
