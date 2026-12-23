@@ -1,0 +1,32 @@
+name: Update Jadwal Shalat Harian
+
+on:
+  schedule:
+    # Berjalan otomatis setiap hari pukul 00:05 WIB (17:05 UTC hari sebelumnya)
+    - cron: '5 17 * * *'
+  workflow_dispatch: # Memungkinkan dijalankan manual dari tab Actions di GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Jalankan skrip pembaruan jadwal
+        run: python update_jadwal.py
+
+      - name: Commit dan push perubahan JSON
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add jadwal_shalat_dan_hadits.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update jadwal shalat harian otomatis" && git push)
