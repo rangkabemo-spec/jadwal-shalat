@@ -3,9 +3,9 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Kamis, 24 Desember 2026",
-    "tanggal_hijriah": "15 Rajab 1448 H",
-    "catatan_khusus": "(Puasa Sunnah Ayaamul Biidh)",
+    "tanggal_masehi": "Jumat, 25 Desember 2026",
+    "tanggal_hijriah": "16 Rajab 1448 H",
+    "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
   "jadwal_shalat": {
@@ -32,14 +32,14 @@
       },
       {
         "nama": "Syuruq",
-        "dki_jakarta": "05:34",
+        "dki_jakarta": "05:35",
         "kota_bekasi": "05:34",
         "kab_bekasi": "05:33",
         "kab_karawang": "05:28"
       },
       {
         "nama": "Dhuha",
-        "dki_jakarta": "06:03",
+        "dki_jakarta": "06:04",
         "kota_bekasi": "06:03",
         "kab_bekasi": "06:02",
         "kab_karawang": "05:57"
@@ -48,38 +48,38 @@
         "nama": "Zhuhur",
         "dki_jakarta": "11:56",
         "kota_bekasi": "11:55",
-        "kab_bekasi": "11:54",
-        "kab_karawang": "11:50"
+        "kab_bekasi": "11:55",
+        "kab_karawang": "11:51"
       },
       {
         "nama": "'Ashar",
         "dki_jakarta": "15:22",
-        "kota_bekasi": "15:21",
+        "kota_bekasi": "15:22",
         "kab_bekasi": "15:21",
-        "kab_karawang": "15:16"
+        "kab_karawang": "15:17"
       },
       {
         "nama": "Maghrib",
         "dki_jakarta": "18:10",
-        "kota_bekasi": "18:09",
+        "kota_bekasi": "18:10",
         "kab_bekasi": "18:09",
-        "kab_karawang": "18:05"
+        "kab_karawang": "18:06"
       },
       {
         "nama": "'Isya",
-        "dki_jakarta": "19:25",
+        "dki_jakarta": "19:26",
         "kota_bekasi": "19:25",
-        "kab_bekasi": "19:24",
-        "kab_karawang": "19:21"
+        "kab_bekasi": "19:25",
+        "kab_karawang": "19:22"
       }
     ]
   },
   "hadits_harian": {
-    "judul": "Sifat kiamat, penggugah hati, dan wara' · Lain-lain",
+    "judul": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنَّ مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكَهُ مَا لَا يَعْنِيهِ",
     "pengantar": "",
-    "teks_arab": "حَدَّثَنَا أَبُو مُوسَى الْأَنْصَارِيُّ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ حَدَّثَنَا شُعْبَةُ عَنْ بُرَيْدِ بْنِ أَبِي مَرْيَمَ عَنْ أَبِي الْحَوْرَاءِ السَّعْدِيِّ قَالَ قُلْتُ لِلْحَسَنِ بْنِ عَلِيٍّ",
-    "terjemahan": "\"Tinggalkan yang meragukanmu kepada sesuatu yang tidak meragukanmu karena kejujuran itu ketenangan dan dusta itu keraguan.\" Dalam hadits ini ada kisahnya. Abu Al Haura` As Sa'di namanya Rabi'ah bin Syaiban. Berkata Abu Isa: Hadits ini hasan shahih.",
-    "sumber_hadits": "HR Tirmidzi 2442",
+    "teks_arab": "قَالَ أَبُو عِيسَى وَهَكَذَا رَوَى غَيْرُ وَاحِدٍ مِنْ أَصْحَابِ الزُّهْرِيِّ عَنْ الزُّهْرِيِّ عَ…",
+    "terjemahan": "\"Sesungguhnya di antara ciri kebaikan keIslaman seseorang adalah meninggalkan sesuatu yang tidak bermanfaat baginya.\" Abu Isa berkata: Demikianlah kebanyakan perawi dari sahabat Az Zuhri telah meriwayatkannya dari Az Zuhri dari Ali bin Husain dari Nabi Shallallahu 'alaihi wa Salam dengann hadits yang semakna dengan hadits Malik secara mursal dan ini menurut kami yang lebih shahih dari pada hadits Abu Salamah dari Abu Hurairah, adapun 'Ali bin Husain tidak pernah bertemu dengan Ali bin Abu Thalib.",
+    "sumber_hadits": "HR Tirmidzi 2240",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
