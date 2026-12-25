@@ -3,8 +3,8 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Jumat, 25 Desember 2026",
-    "tanggal_hijriah": "16 Rajab 1448 H",
+    "tanggal_masehi": "Sabtu, 26 Desember 2026",
+    "tanggal_hijriah": "17 Rajab 1448 H",
     "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
@@ -18,68 +18,68 @@
     "waktu": [
       {
         "nama": "Imsak",
-        "dki_jakarta": "04:05",
-        "kota_bekasi": "04:04",
-        "kab_bekasi": "04:03",
-        "kab_karawang": "03:58"
+        "dki_jakarta": "04:06",
+        "kota_bekasi": "04:05",
+        "kab_bekasi": "04:04",
+        "kab_karawang": "03:59"
       },
       {
         "nama": "Shubuh",
-        "dki_jakarta": "04:15",
-        "kota_bekasi": "04:14",
-        "kab_bekasi": "04:13",
-        "kab_karawang": "04:08"
+        "dki_jakarta": "04:16",
+        "kota_bekasi": "04:15",
+        "kab_bekasi": "04:14",
+        "kab_karawang": "04:09"
       },
       {
         "nama": "Syuruq",
         "dki_jakarta": "05:35",
-        "kota_bekasi": "05:34",
-        "kab_bekasi": "05:33",
-        "kab_karawang": "05:28"
+        "kota_bekasi": "05:35",
+        "kab_bekasi": "05:34",
+        "kab_karawang": "05:29"
       },
       {
         "nama": "Dhuha",
         "dki_jakarta": "06:04",
-        "kota_bekasi": "06:03",
-        "kab_bekasi": "06:02",
-        "kab_karawang": "05:57"
+        "kota_bekasi": "06:04",
+        "kab_bekasi": "06:03",
+        "kab_karawang": "05:58"
       },
       {
         "nama": "Zhuhur",
-        "dki_jakarta": "11:56",
-        "kota_bekasi": "11:55",
+        "dki_jakarta": "11:57",
+        "kota_bekasi": "11:56",
         "kab_bekasi": "11:55",
         "kab_karawang": "11:51"
       },
       {
         "nama": "'Ashar",
-        "dki_jakarta": "15:22",
+        "dki_jakarta": "15:23",
         "kota_bekasi": "15:22",
-        "kab_bekasi": "15:21",
+        "kab_bekasi": "15:22",
         "kab_karawang": "15:17"
       },
       {
         "nama": "Maghrib",
-        "dki_jakarta": "18:10",
+        "dki_jakarta": "18:11",
         "kota_bekasi": "18:10",
-        "kab_bekasi": "18:09",
+        "kab_bekasi": "18:10",
         "kab_karawang": "18:06"
       },
       {
         "nama": "'Isya",
         "dki_jakarta": "19:26",
-        "kota_bekasi": "19:25",
+        "kota_bekasi": "19:26",
         "kab_bekasi": "19:25",
         "kab_karawang": "19:22"
       }
     ]
   },
   "hadits_harian": {
-    "judul": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنَّ مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكَهُ مَا لَا يَعْنِيهِ",
+    "judul": "Iman · Dalil bahwa termasuk dari bagian keimanan adalah mencintai saudaranya sesama muslim",
     "pengantar": "",
-    "teks_arab": "قَالَ أَبُو عِيسَى وَهَكَذَا رَوَى غَيْرُ وَاحِدٍ مِنْ أَصْحَابِ الزُّهْرِيِّ عَنْ الزُّهْرِيِّ عَ…",
-    "terjemahan": "\"Sesungguhnya di antara ciri kebaikan keIslaman seseorang adalah meninggalkan sesuatu yang tidak bermanfaat baginya.\" Abu Isa berkata: Demikianlah kebanyakan perawi dari sahabat Az Zuhri telah meriwayatkannya dari Az Zuhri dari Ali bin Husain dari Nabi Shallallahu 'alaihi wa Salam dengann hadits yang semakna dengan hadits Malik secara mursal dan ini menurut kami yang lebih shahih dari pada hadits Abu Salamah dari Abu Hurairah, adapun 'Ali bin Husain tidak pernah bertemu dengan Ali bin Abu Thalib.",
-    "sumber_hadits": "HR Tirmidzi 2240",
+    "teks_arab": "عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ أَوْ قَالَ لِجَارِهِ مَا يُحِبُّ لِنَفْسِهِ",
+    "terjemahan": "\"Tidaklah salah seorang dari kalian beriman hingga dia mencintai untuk saudaranya, atau dia mengatakan, 'untuk tetangganya sebagaimana yang ia cintai untuk dirinya sendiri.\"",
+    "sumber_hadits": "HR Muslim 64",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
