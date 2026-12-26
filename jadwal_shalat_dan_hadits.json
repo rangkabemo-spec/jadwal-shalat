@@ -3,8 +3,8 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Sabtu, 26 Desember 2026",
-    "tanggal_hijriah": "17 Rajab 1448 H",
+    "tanggal_masehi": "Minggu, 27 Desember 2026",
+    "tanggal_hijriah": "18 Rajab 1448 H",
     "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
@@ -32,14 +32,14 @@
       },
       {
         "nama": "Syuruq",
-        "dki_jakarta": "05:35",
+        "dki_jakarta": "05:36",
         "kota_bekasi": "05:35",
         "kab_bekasi": "05:34",
         "kab_karawang": "05:29"
       },
       {
         "nama": "Dhuha",
-        "dki_jakarta": "06:04",
+        "dki_jakarta": "06:05",
         "kota_bekasi": "06:04",
         "kab_bekasi": "06:03",
         "kab_karawang": "05:58"
@@ -48,38 +48,38 @@
         "nama": "Zhuhur",
         "dki_jakarta": "11:57",
         "kota_bekasi": "11:56",
-        "kab_bekasi": "11:55",
+        "kab_bekasi": "11:56",
         "kab_karawang": "11:51"
       },
       {
         "nama": "'Ashar",
         "dki_jakarta": "15:23",
-        "kota_bekasi": "15:22",
+        "kota_bekasi": "15:23",
         "kab_bekasi": "15:22",
-        "kab_karawang": "15:17"
+        "kab_karawang": "15:18"
       },
       {
         "nama": "Maghrib",
         "dki_jakarta": "18:11",
-        "kota_bekasi": "18:10",
+        "kota_bekasi": "18:11",
         "kab_bekasi": "18:10",
-        "kab_karawang": "18:06"
+        "kab_karawang": "18:07"
       },
       {
         "nama": "'Isya",
-        "dki_jakarta": "19:26",
+        "dki_jakarta": "19:27",
         "kota_bekasi": "19:26",
-        "kab_bekasi": "19:25",
-        "kab_karawang": "19:22"
+        "kab_bekasi": "19:26",
+        "kab_karawang": "19:23"
       }
     ]
   },
   "hadits_harian": {
-    "judul": "Iman · Dalil bahwa termasuk dari bagian keimanan adalah mencintai saudaranya sesama muslim",
+    "judul": "Qusamah, pemberontak, qishah, dan diyat · Apa yang membolehkan tertumpahnya darah seorang Muslim",
     "pengantar": "",
-    "teks_arab": "عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ أَوْ قَالَ لِجَارِهِ مَا يُحِبُّ لِنَفْسِهِ",
-    "terjemahan": "\"Tidaklah salah seorang dari kalian beriman hingga dia mencintai untuk saudaranya, atau dia mengatakan, 'untuk tetangganya sebagaimana yang ia cintai untuk dirinya sendiri.\"",
-    "sumber_hadits": "HR Muslim 64",
+    "teks_arab": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنِّي رَسُولُ اللَّهِ إِلَّا بِإِحْدَى ثَلَاثٍ الثَّيِّبُ الزَّانِي وَالنَّفْسُ بِالنّ…",
+    "terjemahan": "\"Rasulullah shallallahu 'alaihi wasallam bersabda: \"Tidak halal darah seorang muslim yang telah bersaksi bahwa tiada tuhan yang berhak untuk disembah selain Allah dan aku adalah utusan Allah, kecuali satu dari tiga orang berikut ini; seorang janda yang berzina, seseorang yang membunuh orang lain dan orang yang keluar dari agamanya, memisahkan diri dari Jama'ah (murtad).\"",
+    "sumber_hadits": "HR Muslim 3175",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
