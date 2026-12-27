@@ -3,8 +3,8 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Minggu, 27 Desember 2026",
-    "tanggal_hijriah": "18 Rajab 1448 H",
+    "tanggal_masehi": "Senin, 28 Desember 2026",
+    "tanggal_hijriah": "19 Rajab 1448 H",
     "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
@@ -18,68 +18,68 @@
     "waktu": [
       {
         "nama": "Imsak",
-        "dki_jakarta": "04:06",
-        "kota_bekasi": "04:05",
-        "kab_bekasi": "04:04",
-        "kab_karawang": "03:59"
+        "dki_jakarta": "04:07",
+        "kota_bekasi": "04:06",
+        "kab_bekasi": "04:05",
+        "kab_karawang": "04:00"
       },
       {
         "nama": "Shubuh",
-        "dki_jakarta": "04:16",
-        "kota_bekasi": "04:15",
-        "kab_bekasi": "04:14",
-        "kab_karawang": "04:09"
+        "dki_jakarta": "04:17",
+        "kota_bekasi": "04:16",
+        "kab_bekasi": "04:15",
+        "kab_karawang": "04:10"
       },
       {
         "nama": "Syuruq",
         "dki_jakarta": "05:36",
-        "kota_bekasi": "05:35",
-        "kab_bekasi": "05:34",
-        "kab_karawang": "05:29"
+        "kota_bekasi": "05:36",
+        "kab_bekasi": "05:35",
+        "kab_karawang": "05:30"
       },
       {
         "nama": "Dhuha",
         "dki_jakarta": "06:05",
-        "kota_bekasi": "06:04",
-        "kab_bekasi": "06:03",
-        "kab_karawang": "05:58"
+        "kota_bekasi": "06:05",
+        "kab_bekasi": "06:04",
+        "kab_karawang": "05:59"
       },
       {
         "nama": "Zhuhur",
-        "dki_jakarta": "11:57",
-        "kota_bekasi": "11:56",
+        "dki_jakarta": "11:58",
+        "kota_bekasi": "11:57",
         "kab_bekasi": "11:56",
-        "kab_karawang": "11:51"
+        "kab_karawang": "11:52"
       },
       {
         "nama": "'Ashar",
-        "dki_jakarta": "15:23",
+        "dki_jakarta": "15:24",
         "kota_bekasi": "15:23",
         "kab_bekasi": "15:22",
         "kab_karawang": "15:18"
       },
       {
         "nama": "Maghrib",
-        "dki_jakarta": "18:11",
+        "dki_jakarta": "18:12",
         "kota_bekasi": "18:11",
-        "kab_bekasi": "18:10",
+        "kab_bekasi": "18:11",
         "kab_karawang": "18:07"
       },
       {
         "nama": "'Isya",
         "dki_jakarta": "19:27",
-        "kota_bekasi": "19:26",
+        "kota_bekasi": "19:27",
         "kab_bekasi": "19:26",
         "kab_karawang": "19:23"
       }
     ]
   },
   "hadits_harian": {
-    "judul": "Qusamah, pemberontak, qishah, dan diyat · Apa yang membolehkan tertumpahnya darah seorang Muslim",
+    "judul": "Adab · Siapa yang beriman kepada Allah dan hari akhir, jangan mengganggu tetangganya",
     "pengantar": "",
-    "teks_arab": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنِّي رَسُولُ اللَّهِ إِلَّا بِإِحْدَى ثَلَاثٍ الثَّيِّبُ الزَّانِي وَالنَّفْسُ بِالنّ…",
-    "terjemahan": "\"Rasulullah shallallahu 'alaihi wasallam bersabda: \"Tidak halal darah seorang muslim yang telah bersaksi bahwa tiada tuhan yang berhak untuk disembah selain Allah dan aku adalah utusan Allah, kecuali satu dari tiga orang berikut ini; seorang janda yang berzina, seseorang yang membunuh orang lain dan orang yang keluar dari agamanya, memisahkan diri dari Jama'ah (murtad).\"",
-    "sumber_hadits": "HR Muslim 3175",
+    "teks_arab": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلَا يُؤْذِ جَارَهُ وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ وَمَنْ كَانَ يُؤ…",
+    "terjemahan": "\"Barangsiapa berimana kepada Allah dan hari Akhir, janganlah ia mengganggu tetangganya, barangsiapa beriman kepada Allah dan hari Akhir hendaknya ia memuliakan tamunya dan barangsiapa beriman kepada Allah dan hari Akhir hendaknya ia berkata baik atau diam.\"",
+    "sumber_hadits": "HR Bukhari 5559",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
