@@ -3,8 +3,8 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Rabu, 30 Desember 2026",
-    "tanggal_hijriah": "21 Rajab 1448 H",
+    "tanggal_masehi": "Kamis, 31 Desember 2026",
+    "tanggal_hijriah": "22 Rajab 1448 H",
     "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
@@ -19,27 +19,27 @@
       {
         "nama": "Imsak",
         "dki_jakarta": "04:08",
-        "kota_bekasi": "04:07",
-        "kab_bekasi": "04:06",
+        "kota_bekasi": "04:08",
+        "kab_bekasi": "04:07",
         "kab_karawang": "04:01"
       },
       {
         "nama": "Shubuh",
         "dki_jakarta": "04:18",
-        "kota_bekasi": "04:17",
-        "kab_bekasi": "04:16",
+        "kota_bekasi": "04:18",
+        "kab_bekasi": "04:17",
         "kab_karawang": "04:11"
       },
       {
         "nama": "Syuruq",
-        "dki_jakarta": "05:37",
+        "dki_jakarta": "05:38",
         "kota_bekasi": "05:37",
         "kab_bekasi": "05:36",
         "kab_karawang": "05:31"
       },
       {
         "nama": "Dhuha",
-        "dki_jakarta": "06:06",
+        "dki_jakarta": "06:07",
         "kota_bekasi": "06:06",
         "kab_bekasi": "06:05",
         "kab_karawang": "06:00"
@@ -48,22 +48,22 @@
         "nama": "Zhuhur",
         "dki_jakarta": "11:59",
         "kota_bekasi": "11:58",
-        "kab_bekasi": "11:57",
+        "kab_bekasi": "11:58",
         "kab_karawang": "11:53"
       },
       {
         "nama": "'Ashar",
         "dki_jakarta": "15:25",
         "kota_bekasi": "15:24",
-        "kab_bekasi": "15:23",
-        "kab_karawang": "15:19"
+        "kab_bekasi": "15:24",
+        "kab_karawang": "15:20"
       },
       {
         "nama": "Maghrib",
         "dki_jakarta": "18:13",
-        "kota_bekasi": "18:12",
+        "kota_bekasi": "18:13",
         "kab_bekasi": "18:12",
-        "kab_karawang": "18:08"
+        "kab_karawang": "18:09"
       },
       {
         "nama": "'Isya",
@@ -75,11 +75,11 @@
     ]
   },
   "hadits_harian": {
-    "judul": "Buruan, sembelihan, dan hewan-hewan yang dimakan · Perintah untuk belaku baik saat menyembelih",
+    "judul": "Berbakti dan menyambung silaturrahim · Interaksi sosial",
     "pengantar": "",
-    "teks_arab": "عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ إِنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ فَإِذَا قَتَلْتُمْ فَأَحْسِنُوا الْقِتْلَةَ وَإِذَا ذَبَحْتُمْ فَأَحْسِنُوا الذَّبْحَ وَلْيُحِدَّ أَحَدُك…",
-    "terjemahan": "\"Dua perkara yang selalu saya ingat dari Rasulullah shallallahu 'alaihi wasallam, beliau bersabda: \"Sesungguhnya Allah telah mewajibkan supaya selalu bersikap baik terhadap setiap sesuatu, jika kamu membunuh maka bunuhlah dengan cara yang baik, jika kamu menyembelih maka sembelihlah dengan cara yang baik, tajamkan pisaumu dan senangkanlah hewan sembelihanmu.\"",
-    "sumber_hadits": "HR Muslim 3615",
+    "teks_arab": "عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَهُ قَالَ مَحْمُودٌ وَالصَّحِيحُ حَدِيثُ أَبِي ذَرٍّ",
+    "terjemahan": "\"Bertakwalah kamu kepada Allah dimana saja kamu berada dan ikutilah setiap keburukan dengan kebaikan yang dapat menghapuskannya, serta pergauilah manusia dengan akhlak yang baik.\" Hadits semakna juga diriwayatkan oleh Abu Hurairah. Abu Isa berkata; Ini adalah hadits hasan shahih.",
+    "sumber_hadits": "HR Tirmidzi 1910",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
