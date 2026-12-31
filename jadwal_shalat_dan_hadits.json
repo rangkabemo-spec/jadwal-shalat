@@ -3,8 +3,8 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Kamis, 31 Desember 2026",
-    "tanggal_hijriah": "22 Rajab 1448 H",
+    "tanggal_masehi": "Jumat, 1 Januari 2027",
+    "tanggal_hijriah": "23 Rajab 1448 H",
     "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
@@ -18,43 +18,43 @@
     "waktu": [
       {
         "nama": "Imsak",
-        "dki_jakarta": "04:08",
+        "dki_jakarta": "04:09",
         "kota_bekasi": "04:08",
         "kab_bekasi": "04:07",
-        "kab_karawang": "04:01"
+        "kab_karawang": "04:02"
       },
       {
         "nama": "Shubuh",
-        "dki_jakarta": "04:18",
+        "dki_jakarta": "04:19",
         "kota_bekasi": "04:18",
         "kab_bekasi": "04:17",
-        "kab_karawang": "04:11"
+        "kab_karawang": "04:12"
       },
       {
         "nama": "Syuruq",
         "dki_jakarta": "05:38",
-        "kota_bekasi": "05:37",
-        "kab_bekasi": "05:36",
-        "kab_karawang": "05:31"
+        "kota_bekasi": "05:38",
+        "kab_bekasi": "05:37",
+        "kab_karawang": "05:32"
       },
       {
         "nama": "Dhuha",
         "dki_jakarta": "06:07",
-        "kota_bekasi": "06:06",
-        "kab_bekasi": "06:05",
-        "kab_karawang": "06:00"
+        "kota_bekasi": "06:07",
+        "kab_bekasi": "06:06",
+        "kab_karawang": "06:01"
       },
       {
         "nama": "Zhuhur",
         "dki_jakarta": "11:59",
-        "kota_bekasi": "11:58",
+        "kota_bekasi": "11:59",
         "kab_bekasi": "11:58",
-        "kab_karawang": "11:53"
+        "kab_karawang": "11:54"
       },
       {
         "nama": "'Ashar",
         "dki_jakarta": "15:25",
-        "kota_bekasi": "15:24",
+        "kota_bekasi": "15:25",
         "kab_bekasi": "15:24",
         "kab_karawang": "15:20"
       },
@@ -67,19 +67,19 @@
       },
       {
         "nama": "'Isya",
-        "dki_jakarta": "19:28",
+        "dki_jakarta": "19:29",
         "kota_bekasi": "19:28",
-        "kab_bekasi": "19:27",
-        "kab_karawang": "19:24"
+        "kab_bekasi": "19:28",
+        "kab_karawang": "19:25"
       }
     ]
   },
   "hadits_harian": {
-    "judul": "Berbakti dan menyambung silaturrahim · Interaksi sosial",
+    "judul": "Sifat kiamat, penggugah hati, dan wara' · Lain-lain",
     "pengantar": "",
-    "teks_arab": "عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَهُ قَالَ مَحْمُودٌ وَالصَّحِيحُ حَدِيثُ أَبِي ذَرٍّ",
-    "terjemahan": "\"Bertakwalah kamu kepada Allah dimana saja kamu berada dan ikutilah setiap keburukan dengan kebaikan yang dapat menghapuskannya, serta pergauilah manusia dengan akhlak yang baik.\" Hadits semakna juga diriwayatkan oleh Abu Hurairah. Abu Isa berkata; Ini adalah hadits hasan shahih.",
-    "sumber_hadits": "HR Tirmidzi 1910",
+    "teks_arab": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ مُوسَى أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ أَخْبَرَنَا لَيْثُ بْنُ سَعْدٍ وَابْنُ لَهِيعَةَ عَنْ قَيْسِ بْنِ الْحَجَّاجِ قَالَ ح و حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ ا…",
+    "terjemahan": "\"Hai 'nak, sesungguhnya aku akan mengajarimu beberapa kalimat; jagalah Allah niscaya Ia menjagamu, jagalah Allah niscaya kau menemui-Nya dihadapanmu, bila kau meminta, mintalah pada Allah dan bila kau meminta pertolongan, mintalah kepada Allah, ketahuilah sesungguhnya seandainya ummat bersatu untuk memberimu manfaat, mereka tidak akan memberi manfaat apa pun selain yang telah ditakdirkan Allah untukmu dan seandainya bila mereka bersatu untuk membahayakanmu, mereka tidak akan membahayakanmu sama sekali kecuali yang telah ditakdirkan Allah padamu, pena-pena telah diangkat dan lembaran-lembaran …",
+    "sumber_hadits": "HR Tirmidzi 2440",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
