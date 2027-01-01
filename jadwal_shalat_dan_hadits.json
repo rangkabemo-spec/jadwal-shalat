@@ -3,8 +3,8 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Jumat, 1 Januari 2027",
-    "tanggal_hijriah": "23 Rajab 1448 H",
+    "tanggal_masehi": "Sabtu, 2 Januari 2027",
+    "tanggal_hijriah": "24 Rajab 1448 H",
     "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
@@ -18,68 +18,68 @@
     "waktu": [
       {
         "nama": "Imsak",
-        "dki_jakarta": "04:09",
-        "kota_bekasi": "04:08",
-        "kab_bekasi": "04:07",
-        "kab_karawang": "04:02"
+        "dki_jakarta": "04:10",
+        "kota_bekasi": "04:09",
+        "kab_bekasi": "04:08",
+        "kab_karawang": "04:03"
       },
       {
         "nama": "Shubuh",
-        "dki_jakarta": "04:19",
-        "kota_bekasi": "04:18",
-        "kab_bekasi": "04:17",
-        "kab_karawang": "04:12"
+        "dki_jakarta": "04:20",
+        "kota_bekasi": "04:19",
+        "kab_bekasi": "04:18",
+        "kab_karawang": "04:13"
       },
       {
         "nama": "Syuruq",
-        "dki_jakarta": "05:38",
+        "dki_jakarta": "05:39",
         "kota_bekasi": "05:38",
         "kab_bekasi": "05:37",
         "kab_karawang": "05:32"
       },
       {
         "nama": "Dhuha",
-        "dki_jakarta": "06:07",
+        "dki_jakarta": "06:08",
         "kota_bekasi": "06:07",
         "kab_bekasi": "06:06",
         "kab_karawang": "06:01"
       },
       {
         "nama": "Zhuhur",
-        "dki_jakarta": "11:59",
+        "dki_jakarta": "12:00",
         "kota_bekasi": "11:59",
-        "kab_bekasi": "11:58",
+        "kab_bekasi": "11:59",
         "kab_karawang": "11:54"
       },
       {
         "nama": "'Ashar",
-        "dki_jakarta": "15:25",
+        "dki_jakarta": "15:26",
         "kota_bekasi": "15:25",
         "kab_bekasi": "15:24",
         "kab_karawang": "15:20"
       },
       {
         "nama": "Maghrib",
-        "dki_jakarta": "18:13",
+        "dki_jakarta": "18:14",
         "kota_bekasi": "18:13",
-        "kab_bekasi": "18:12",
-        "kab_karawang": "18:09"
+        "kab_bekasi": "18:13",
+        "kab_karawang": "18:10"
       },
       {
         "nama": "'Isya",
         "dki_jakarta": "19:29",
-        "kota_bekasi": "19:28",
+        "kota_bekasi": "19:29",
         "kab_bekasi": "19:28",
         "kab_karawang": "19:25"
       }
     ]
   },
   "hadits_harian": {
-    "judul": "Sifat kiamat, penggugah hati, dan wara' · Lain-lain",
+    "judul": "Hadits-hadits yang meriwayatkan tentang para nabi · Hadits gua",
     "pengantar": "",
-    "teks_arab": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ مُوسَى أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ أَخْبَرَنَا لَيْثُ بْنُ سَعْدٍ وَابْنُ لَهِيعَةَ عَنْ قَيْسِ بْنِ الْحَجَّاجِ قَالَ ح و حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ ا…",
-    "terjemahan": "\"Hai 'nak, sesungguhnya aku akan mengajarimu beberapa kalimat; jagalah Allah niscaya Ia menjagamu, jagalah Allah niscaya kau menemui-Nya dihadapanmu, bila kau meminta, mintalah pada Allah dan bila kau meminta pertolongan, mintalah kepada Allah, ketahuilah sesungguhnya seandainya ummat bersatu untuk memberimu manfaat, mereka tidak akan memberi manfaat apa pun selain yang telah ditakdirkan Allah untukmu dan seandainya bila mereka bersatu untuk membahayakanmu, mereka tidak akan membahayakanmu sama sekali kecuali yang telah ditakdirkan Allah padamu, pena-pena telah diangkat dan lembaran-lembaran …",
-    "sumber_hadits": "HR Tirmidzi 2440",
+    "teks_arab": "قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ إِذَا لَمْ تَسْتَحْيِ فَافْعَلْ مَا شِئْتَ",
+    "terjemahan": "\"Sesungguhnya diantara yang didapatkan manusia dari perkataan (yang disepakati) para Nabi adalah; \"Jika kamu tidak malu, berbuatlah sesukamu\".",
+    "sumber_hadits": "HR Bukhari 3224",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
