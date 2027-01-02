@@ -3,8 +3,8 @@
   "poster_config": {
     "judul": "JADWAL SHALAT",
     "subjudul": "Untuk DKI Jakarta, Bekasi & Karawang",
-    "tanggal_masehi": "Sabtu, 2 Januari 2027",
-    "tanggal_hijriah": "24 Rajab 1448 H",
+    "tanggal_masehi": "Minggu, 3 Januari 2027",
+    "tanggal_hijriah": "25 Rajab 1448 H",
     "catatan_khusus": "",
     "sumber_jadwal": "https://bimasislam.kemenag.go.id/jadwalshalat"
   },
@@ -33,53 +33,53 @@
       {
         "nama": "Syuruq",
         "dki_jakarta": "05:39",
-        "kota_bekasi": "05:38",
-        "kab_bekasi": "05:37",
-        "kab_karawang": "05:32"
+        "kota_bekasi": "05:39",
+        "kab_bekasi": "05:38",
+        "kab_karawang": "05:33"
       },
       {
         "nama": "Dhuha",
         "dki_jakarta": "06:08",
-        "kota_bekasi": "06:07",
-        "kab_bekasi": "06:06",
-        "kab_karawang": "06:01"
+        "kota_bekasi": "06:08",
+        "kab_bekasi": "06:07",
+        "kab_karawang": "06:02"
       },
       {
         "nama": "Zhuhur",
         "dki_jakarta": "12:00",
-        "kota_bekasi": "11:59",
+        "kota_bekasi": "12:00",
         "kab_bekasi": "11:59",
-        "kab_karawang": "11:54"
+        "kab_karawang": "11:55"
       },
       {
         "nama": "'Ashar",
         "dki_jakarta": "15:26",
-        "kota_bekasi": "15:25",
-        "kab_bekasi": "15:24",
-        "kab_karawang": "15:20"
+        "kota_bekasi": "15:26",
+        "kab_bekasi": "15:25",
+        "kab_karawang": "15:21"
       },
       {
         "nama": "Maghrib",
         "dki_jakarta": "18:14",
-        "kota_bekasi": "18:13",
+        "kota_bekasi": "18:14",
         "kab_bekasi": "18:13",
         "kab_karawang": "18:10"
       },
       {
         "nama": "'Isya",
-        "dki_jakarta": "19:29",
+        "dki_jakarta": "19:30",
         "kota_bekasi": "19:29",
-        "kab_bekasi": "19:28",
+        "kab_bekasi": "19:29",
         "kab_karawang": "19:25"
       }
     ]
   },
   "hadits_harian": {
-    "judul": "Hadits-hadits yang meriwayatkan tentang para nabi · Hadits gua",
+    "judul": "Iman · Sifat-sifat Islam",
     "pengantar": "",
-    "teks_arab": "قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ إِذَا لَمْ تَسْتَحْيِ فَافْعَلْ مَا شِئْتَ",
-    "terjemahan": "\"Sesungguhnya diantara yang didapatkan manusia dari perkataan (yang disepakati) para Nabi adalah; \"Jika kamu tidak malu, berbuatlah sesukamu\".",
-    "sumber_hadits": "HR Bukhari 3224",
+    "teks_arab": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَأَبُو كُرَيْبٍ قَالَا حَدَّثَنَا ابْنُ نُمَيْرٍ ح و حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ وَإِسْحَقُ بْنُ إِبْرَاهِيمَ جَمِيعًا عَنْ جَرِيرٍ ح و حَدَّثَنَا أَبُو كُرَيْبٍ حَدَّ…",
+    "terjemahan": "\"Saya berkata, 'Wahai Rasulullah, katakanlah kepadaku dalam Islam suatu perkataan yang tidak aku tanyakan kepada seorang pun setelahmu -dan dalam riwayat hadits Abu Usamah- selainmu.' Beliau menjawab: 'Katakanlah, 'aku beriman kepada Allah' lalu beristiqamahlah.\"",
+    "sumber_hadits": "HR Muslim 55",
     "url_sumber_hadits": "https://hadits.in/harian"
   },
   "footer": {
